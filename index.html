@@ -36,7 +36,7 @@ body{margin:0;background:#fcf8f1}
 #mb .blob{position:absolute;border-radius:50%;background:var(--o);filter:blur(80px);opacity:.35;animation:mbBlob 10s ease-in-out infinite alternate;pointer-events:none}
 #mb .strip{background:var(--d);color:var(--c);padding:14px 0;rotate:-1.5deg;width:104%;margin-left:-2%;white-space:nowrap;overflow:hidden;font-weight:600;font-size:22px;position:relative;z-index:2}
 #mb .strip div{display:inline-block}
-#mb .about{background:var(--o);padding:110px 0 80px;margin-top:-14px;position:relative}
+#mb .about{background:var(--o);padding:128px 0 80px;margin-top:-32px;position:relative}
 #mb .about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
 #mb .photo{aspect-ratio:3/4;border:5px solid var(--c);border-radius:30px;overflow:hidden;max-width:360px;width:100%;margin:auto}
 #mb h2{font-size:clamp(36px,6vw,64px)}
@@ -131,6 +131,15 @@ body{margin:0;background:#fcf8f1}
 @keyframes mbPulse{0%{box-shadow:0 0 0 0 #ff914daa}70%,100%{box-shadow:0 0 0 16px #ff914d00}}
 @media(max-width:760px){#mb .hero .wrap,#mb .about .wrap,#mb .feat{grid-template-columns:1fr}#mb .stage{height:340px}#mb nav>b:last-child{display:none}}
 @media(prefers-reduced-motion:reduce){#mb *{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}#mb .curtain{display:none}}
+/* icons only, no circle */
+#mb .ico,#mb .hero .ico,#mb .cols .ico{background:none;width:auto;height:auto;font-size:44px;color:var(--d);margin-right:18px}
+#mb .cols .ico{color:var(--c)}
+#mb .ico:hover,#mb .hero .ico:hover{background:none;color:var(--o)}
+#mb .cols .ico:hover{color:var(--d)}
+/* outline arrows */
+#mb .go{background:none;border:2px solid var(--o);color:var(--o);font-size:18px}
+#mb .card:hover .go{background:var(--o);color:var(--d)}
+#mb .feat .meta{justify-content:flex-start;gap:28px}
 </style>
 <div id="mb">
 <div class="curtain" aria-hidden="true"><div data-hop>maebby</div></div>
@@ -199,14 +208,14 @@ body{margin:0;background:#fcf8f1}
 <script>
 (function(){
 /* ===== EDIT HERE: your links ===== */
-const LINKS = { linkedin:"https://www.linkedin.com/in/jannaboitizon", facebook:"", cv:"cv.pdf" };  // an icon stays hidden until its link is filled in
+const LINKS = { linkedin:"https://www.linkedin.com/in/jannaboitizon", cv:"cv.pdf" };  // an icon stays hidden until its link is filled in
 
 /* ===== PHOTO LINKS ===== */
 const MY_PHOTOS = {
   me: "https://raw.githubusercontent.com/maebby/portfolio/main/jgrphc/me.png",
   capstone: "https://raw.githubusercontent.com/maebby/portfolio/main/jgrphc/capslayout.png",
   book: "https://raw.githubusercontent.com/maebby/portfolio/main/jgrphc/mobilelayout.png",
-  rock: "https://raw.githubusercontent.com/maebby/portfolio/main/jgrphc/rposter.png",
+  rock: "https://raw.githubusercontent.com/maebby/portfolio/main/jgrphc/rposter.jpg",
   magazine: "https://raw.githubusercontent.com/maebby/portfolio/main/jgrphc/grmagcov.jpg",
   event: "https://raw.githubusercontent.com/maebby/portfolio/main/jgrphc/eventposter.png",
   brand: "https://raw.githubusercontent.com/maebby/portfolio/main/jgrphc/fbjlogo.png",
@@ -220,32 +229,58 @@ const IMG = MY_PHOTOS;
    Fill in "study" to add a case study, e.g. study:{Problem:"...",Role:"...",Process:"...",Result:"..."} ===== */
 const WORKS = [
  {img:"capstone",cat:"Apps & Web",title:"Capstone Project",tags:"Academic · Mobile / Web Development",study:{
-   "Overview":
-   "LEARNOVA++ is our capstone project: a learning platform for Inosloban-Marawoy Integrated National High School in Lipa City. Students, teachers and school admins each get their own web portal, and students also get an Android mobile app. The platform keeps lessons, quizzes and grades in one place, and it uses AI to spot where each student is struggling and help them catch up.",
-   
-   "Key features":
-   "Weakness analysis by subject and topic, based on lower and higher order thinking skills (LOTS and HOTS). Recommended remedial content for each student. An AI learning assistant that helps faculty create reviewers from student weaknesses. Class rankings and leaderboards that stay anonymous. Anonymous teacher evaluation.",
-   
-   "The problem":
-   "The school has nearly 4,000 students and teachers, but no learning management system. Lessons and materials were scattered, and teachers usually found out a student was struggling only after it was too late to help. In our survey of 16 educators, 75% of those who take more than a week to spot a weakness called that detection too late. Teacher evaluations were also done on paper, so students couldn't give honest feedback anonymously.",
-   
-   "My role":
-   "I designed and built the student mobile app on my own, using Flutter for Android. That covers the screens students use every day: dashboard, class schedule, lessons, assignments, quizzes, performance and rankings, notifications and profile. It also includes 'My Weaknesses', which shows which topics need the most attention, and 'LearnFix', which gives personalized review material and practice quizzes. My teammates and I built the web portals and backend together. Because I worked with them, I understand how the whole system fits together, from the AI analysis to the teacher tools.",
-   
-   "Design process":
-   "We started by talking to the school. We interviewed the Assistant Principal and surveyed teachers about their problems. Then I sketched the app screens and built clickable prototypes in Figma. I kept the design simple so students could find their lessons and weak topics in a few taps. During development we held regular check-ins with the principal, assistant principal, a faculty representative and student representatives. We adjusted features based on what they said. Near the end, 106 people tested the system: 70 students, 29 teachers, 2 administrators and 5 IT experts. They rated it on how well it works, how easy it is to use and how secure it is.",
-   
-   "Outcome":
-   "Every group rated LEARNOVA++ 'Strongly Agree' on a 5-point scale: teachers 4.94, students 4.90, administrators 5.00 and IT experts 4.91. All of these were above our 4.0 target. Security scored a perfect 5.00 from teachers, students and administrators. This project taught me how to turn real school problems into screens students actually want to use. It also taught me to build for a user group I could talk to directly, and to work with a team where the mobile and web sides have to match."
+   "Overview":"LEARNOVA++ is our capstone project: a learning platform for Inosloban-Marawoy Integrated National High School in Lipa City. Students, teachers and school admins each get their own web portal, and students also get an Android mobile app. The platform keeps lessons, quizzes and grades in one place, and it uses AI to spot where each student is struggling and help them catch up.",
+   "Key features":"Weakness analysis by subject and topic, based on lower and higher order thinking skills (LOTS and HOTS). Recommended remedial content for each student. An AI learning assistant that helps faculty create reviewers from student weaknesses. Class rankings and leaderboards that stay anonymous. Anonymous teacher evaluation.",
+   "The problem":"The school has nearly 4,000 students and teachers, but no learning management system. Lessons and materials were scattered, and teachers usually found out a student was struggling only after it was too late to help. In our survey of 16 educators, 75% of those who take more than a week to spot a weakness called that detection too late. Teacher evaluations were also done on paper, so students couldn't give honest feedback anonymously.",
+   "My role":"I designed and built the student mobile app on my own, using Flutter for Android. That covers the screens students use every day: dashboard, class schedule, lessons, assignments, quizzes, performance and rankings, notifications and profile. It also includes 'My Weaknesses', which shows which topics need the most attention, and 'LearnFix', which gives personalized review material and practice quizzes. My teammates and I built the web portals and backend together. Because I worked with them, I understand how the whole system fits together, from the AI analysis to the teacher tools.",
+   "Design process":"We started by talking to the school. We interviewed the Assistant Principal and surveyed teachers about their problems. Then I sketched the app screens and built clickable prototypes in Figma. I kept the design simple so students could find their lessons and weak topics in a few taps. During development we held regular check-ins with the principal, assistant principal, a faculty representative and student representatives. We adjusted features based on what they said. Near the end, 106 people tested the system: 70 students, 29 teachers, 2 administrators and 5 IT experts. They rated it on how well it works, how easy it is to use and how secure it is.",
+   "Outcome":"Every group rated LEARNOVA++ 'Strongly Agree' on a 5-point scale: teachers 4.94, students 4.90, administrators 5.00 and IT experts 4.91. All of these were above our 4.0 target. Security scored a perfect 5.00 from teachers, students and administrators. This project taught me how to turn real school problems into screens students actually want to use. It also taught me to build for a user group I could talk to directly, and to work with a team where the mobile and web sides have to match."
  },
  gallery:[]   // extra screenshots, e.g. ["jgrphc/screen1.png","jgrphc/screen2.png"]
-},
- {img:"book",cat:"Apps & Web",title:"Book App Prototype",tags:"Academic · Mobile UI design & Interface Organization"},
- {img:"rock",cat:"Posters & Editorial",title:"Rock Poster",tags:"Graphic Design · Composition · Typography"},
- {img:"magazine",cat:"Posters & Editorial",title:"Magazine Cover",tags:"Editorial Design · Typography · Layout Design · Visual Composition"},
- {img:"event",cat:"Posters & Editorial",title:"Event Poster",tags:"Event Poster Design · Editorial Layout · Typography"},
- {img:"brand",cat:"Branding & Marketing",title:"Branding Design",tags:"Logo Design · Promotional Design · E-commerce"},
- {img:"food",cat:"Branding & Marketing",title:"Food & Beverage Advertising",tags:"Marketing Graphics · Promotional Design · Typography"}
+ },
+
+ {img:"book",cat:"Apps & Web",title:"Book App Prototype",tags:"Academic · Mobile UI design & Interface Organization",study:{
+   "Overview":"An academic prototype of a mobile book shopping app, where readers can discover books and manage their account.",
+   "Key features":"Featured books, categories and best sellers on the home screen. A profile with wishlist, orders and reading history. Settings for account details, notifications, dark mode and language.",
+   "The goal":"To help readers browse many books without feeling overwhelmed, and find account options quickly.",
+   "My role":"I designed the mobile screens and organized the layout and navigation.",
+   "Design process":"I grouped related options into clear sections, used book covers as the main visuals, and kept the bottom navigation the same on every screen. Soft greens, yellows and peach keep it warm and friendly."
+ }},
+
+ {img:"rock",cat:"Posters & Editorial",title:"Rock Poster",tags:"Graphic Design · Composition · Typography",study:{
+   "Overview":"A poster design featuring the Japanese rock band ONE OK ROCK.",
+   "Concept":"I wanted it to feel raw and energetic, like a vintage gig poster.",
+   "My role":"Layout, photo treatment and typography.",
+   "Design choices":"A two-color palette of deep red and cream ties the different photos together. The group shot sits in the center, with smaller live performance shots framing it. The band name is stacked in large rounded letters to anchor the bottom."
+ }},
+
+ {img:"magazine",cat:"Posters & Editorial",title:"Magazine Cover",tags:"Editorial Design · Typography · Layout Design · Visual Composition",study:{
+   "Overview":"An editorial cover design about Gracie Abrams' debut album, Good Riddance.",
+   "Concept":"A quiet, intimate mood to match an emotional album.",
+   "My role":"Cover layout, typography and color treatment.",
+   "Design choices":"The album title runs up the side and across the top, framing the portrait like a masthead. Warm amber on black keeps the focus on the face. Small details such as the issue number and release date make it read like a real magazine."
+ }},
+
+ {img:"event",cat:"Posters & Editorial",title:"Event Poster",tags:"Event Poster Design · Editorial Layout · Typography",study:{
+   "Overview":"A poster for a health seminar called How to Live a Healthier Life.",
+   "The goal":"To make the topic feel approachable and the event details easy to find.",
+   "My role":"Poster layout and typography.",
+   "Design choices":"Vegetable and leaf illustrations frame the content and hint at healthy living. A large title leads the eye first, followed by a clear date block, the venue and a register button."
+ }},
+
+ {img:"brand",cat:"Branding & Marketing",title:"Branding Design",tags:"Logo Design · Promotional Design · E-commerce",study:{
+   "Overview":"A logo for Fits by J, a clothing brand.",
+   "The goal":"An elegant, feminine identity that stays readable on tags, packaging and online shops.",
+   "My role":"Logo design and color selection.",
+   "Design choices":"A classic serif paired with a flowing script J gives the name a personal signature. Widely spaced lettering for CLOTHING balances it, and warm brown on blush keeps it soft."
+ }},
+
+ {img:"food",cat:"Branding & Marketing",title:"Food & Beverage Advertising",tags:"Marketing Graphics · Promotional Design · Typography",study:{
+   "Overview":"A grand opening promo for Seoul Foodie, an eatery offering Filipino-Korean fusion silog.",
+   "The goal":"To announce the opening and make the price and opening hours easy to spot.",
+   "My role":"Promotional layout and typography.",
+   "Design choices":"A bold gradient headline grabs attention first. Warm orange and brown suit the food, the price sits in its own speech bubble, and the dishes take up the center."
+ }}
 ];
 
 const root=document.getElementById("mb"), $=s=>root.querySelector(s), $$=s=>[...root.querySelectorAll(s)];
@@ -276,7 +311,7 @@ new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){$(".wipe").classList.
 const card=(w,i)=>`<div class="rv" style="transition-delay:${i%3*.12}s"><div class="card" tabindex="0" role="button" data-open="${WORKS.indexOf(w)}"><div class="pic"><img src="${IMG[w.img]}" alt="${w.title}"></div><div class="meta"><div><h3>${w.title}</h3><p>${w.tags}</p></div><span class="go">→</span></div></div></div>`;
 function show(cat){
  const list=WORKS.filter(w=>cat==="All"||w.cat===cat), [f,...rest]=list;
- $("#mbWork").innerHTML=`<div class="card feat swap" tabindex="0" role="button" data-open="${WORKS.indexOf(f)}"><div class="pic"><img src="${IMG[f.img]}" alt="${f.title}"></div><div><p><b>FEATURED</b></p><div class="meta"><div><h3>${f.title}</h3><p>${f.tags}</p></div><span class="go">→</span></div>${f.study?'<p class="cta">View case study</p>':""}</div></div><div class="grid">${rest.map(card).join("")}</div>`;
+ $("#mbWork").innerHTML=`<div class="card feat swap" tabindex="0" role="button" data-open="${WORKS.indexOf(f)}"><div class="pic"><img src="${IMG[f.img]}" alt="${f.title}"></div><div><p><b>FEATURED</b></p><div class="meta"><div><h3>${f.title}</h3><p>${f.tags}</p></div><span class="go">→</span></div></div></div><div class="grid">${rest.map(card).join("")}</div>`;
  $$("#mbTabs button").forEach(b=>b.classList.toggle("on",b.textContent===cat));
  watch(); if(mouse) $$(".card").forEach(tilt);
 }
