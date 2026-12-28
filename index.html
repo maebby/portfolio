@@ -1,6 +1,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css" rel="stylesheet">
 <style>
 body{margin:0;background:#fcf8f1}
 #mb{--c:#fcf8f1;--d:#3e3e3e;--o:#ff914d;background:var(--c);color:var(--d);font-family:Poppins,system-ui,sans-serif;line-height:1.6;overflow:hidden}
@@ -94,6 +95,31 @@ body{margin:0;background:#fcf8f1}
 #mb .draw{stroke-dasharray:320;animation:mbDraw 3s 2.2s ease-in-out infinite alternate both}
 @keyframes mbSpin{to{rotate:360deg}}
 @keyframes mbDraw{from{stroke-dashoffset:320}}
+#mb .words span{opacity:1}
+#mb .ico{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--d);color:var(--c);font-size:20px;margin-right:10px;transition:transform .3s,background .3s}
+#mb .ico:hover{transform:translateY(-6px) rotate(-10deg);background:var(--o);translate:0 0}
+#mb .hero .ico{background:var(--o);color:var(--d)}
+#mb .cols .ico{display:inline-grid;color:var(--c)}
+#mb .skills i{cursor:default}
+#mb .skills i:hover,#mb .skills i:focus{background:var(--d);color:var(--c);transform:translateY(-10px) rotate(-6deg) scale(1.12);box-shadow:0 12px 24px #3e3e3e55}
+#mb .meta{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px}
+#mb .meta h3{margin:0}
+#mb .meta .go,#mb .card:hover .meta .go{flex:none;margin:0;width:38px;height:38px}
+#mb .card:hover .go{transform:translateX(5px) scale(1.15)}
+#mb .go{transition:transform .3s}
+#mb .cta{margin-top:14px;font-weight:600;text-decoration:underline;text-decoration-color:var(--o);text-decoration-thickness:3px}
+#mb .case{position:fixed;inset:0;z-index:18;background:var(--c);overflow:auto;padding:90px 0 70px;display:none}
+#mb .case.open{display:block;animation:mbIn .5s}
+#mb .case .wrap{max-width:900px}
+#mb .case .kicker{color:var(--o);font-weight:700;margin-top:36px}
+#mb .case .shot{height:auto;border-radius:22px;margin:28px 0}
+#mb .case .row{display:grid;grid-template-columns:1fr 2fr;gap:24px;padding:30px 0;border-top:2px solid #3e3e3e1f;animation:mbIn .8s both}
+#mb .case .row h3{font-size:21px}
+#mb .case .row span{display:block;color:var(--o);font-size:38px}
+#mb .gal{display:grid;gap:18px;margin-bottom:36px}
+#mb .gal img{height:auto;border-radius:18px}
+@media(max-width:760px){#mb .case .row{grid-template-columns:1fr;gap:8px}}
+#mb .pin{color:var(--o);font-size:22px;vertical-align:-4px;margin-right:4px}
 @keyframes mbUp{to{transform:translateY(-101%);visibility:hidden}}
 @keyframes mbHop{from{opacity:0;transform:translateY(60px)}}
 @keyframes mbDrop{from{opacity:0;transform:translateY(-70px) rotate(-25deg)}to{opacity:1;transform:none}}
@@ -120,7 +146,7 @@ body{margin:0;background:#fcf8f1}
    <div class="line"></div>
    <h3 class="role in1" style="animation-delay:2.4s">BSIT Student (Mobile &amp; Web Apps)<br>UI/UX &amp; Visual Designer</h3>
    <p class="in1" style="animation-delay:2.6s;max-width:540px;margin:14px 0 22px">I care about how things look and how they feel to use — currently building skills toward crafting digital experiences that are as intentional as they are functional.</p>
-   <div class="in1" style="animation-delay:2.8s;display:flex;gap:18px;align-items:center;flex-wrap:wrap"><button class="btn" data-go="works">See my works</button><a href="#" data-link="linkedin" target="_blank">LinkedIn ↗</a></div>
+   <div class="in1" style="animation-delay:2.8s;display:flex;gap:18px;align-items:center;flex-wrap:wrap"><button class="btn" data-go="works">See my works</button><a class="ico" href="#" data-link="linkedin" target="_blank" aria-label="LinkedIn"><i class="ph-fill ph-linkedin-logo"></i></a></div>
   </div>
   <div class="stage in1" style="animation-delay:2s" aria-hidden="true">
    <div class="shape" data-depth="25" style="left:4%;top:8%;width:74%;height:52%;rotate:-6deg"><div class="win"><i></i><i></i><i></i><b style="width:60%"></b><b style="width:85%"></b><b style="width:40%;background:#ff914d"></b></div></div>
@@ -139,13 +165,13 @@ body{margin:0;background:#fcf8f1}
   <div class="photo wipe"><img data-img="me" alt="Janna Boitizon"></div>
   <div>
    <h2 class="rv">About Me</h2>
-   <p class="words" style="font-weight:500;margin-top:16px">I’m Janna Boitizon (maebby), a BSIT student majoring in Mobile and Web Applications with a focus on UI/UX and visual design. Inspired by story-driven games, manga, and editorial layouts, I’m drawn to how pacing, clarity, and detail shape the way people experience a story—and I bring that same mindset to crafting intentional digital and visual products.</p>
+   <p class="words rv" style="font-weight:500;margin-top:16px">I’m Janna Boitizon (maebby), a BSIT student majoring in Mobile and Web Applications with a focus on UI/UX and visual design. Inspired by story-driven games, manga, and editorial layouts, I’m drawn to how pacing, clarity, and detail shape the way people experience a story—and I bring that same mindset to crafting intentional digital and visual products.</p>
    <h4 class="rv">SOFTWARE SKILLS</h4>
-   <div class="skills rv"><i>Figma</i><i>Photoshop</i><i>Canva</i><i>CapCut</i><i>Visual Studio Code</i><i>Android Studio</i></div>
+   <div class="skills rv"><i tabindex="0">Figma</i><i tabindex="0">Photoshop</i><i tabindex="0">Canva</i><i tabindex="0">CapCut</i><i tabindex="0">Visual Studio Code</i><i tabindex="0">Android Studio</i></div>
   </div>
  </div>
 </section>
-<div class="info rv"><a class="btn" href="#" data-link="cv" target="_blank">⤓ DOWNLOAD CV</a><span>📍 Lipa City, Batangas, PH</span><a href="mailto:boitizonjannamae@gmail.com" target="_blank">✉ boitizonjannamae@gmail.com</a></div>
+<div class="info rv"><a class="btn" href="#" data-link="cv" target="_blank"><i class="ph-fill ph-download-simple" aria-hidden="true"></i> DOWNLOAD CV</a><span><i class="ph-fill ph-map-pin pin" aria-hidden="true"></i> Lipa City, Batangas, PH</span><a href="mailto:boitizonjannamae@gmail.com" target="_blank"><i class="ph-fill ph-envelope-simple pin" aria-hidden="true"></i> boitizonjannamae@gmail.com</a></div>
 
 <section class="works" id="mb-works"><div class="wrap">
  <h2 class="rv">All My Works</h2>
@@ -161,25 +187,26 @@ body{margin:0;background:#fcf8f1}
   <h3 class="rv" style="font-size:clamp(24px,4vw,40px)">I'd love to hear from you!</h3>
   <p class="rv">For opportunities, collaborations, or just to say hello.</p>
   <div class="cols rv">
-   <div><h4>SOCIAL PLATFORMS</h4><a href="#" data-link="linkedin" target="_blank">LinkedIn ↗</a><a href="#" data-link="facebook" target="_blank">Facebook ↗</a></div>
+   <div><h4>SOCIAL PLATFORMS</h4><a class="ico" href="#" data-link="linkedin" target="_blank" aria-label="LinkedIn"><i class="ph-fill ph-linkedin-logo"></i></a><a class="ico" href="#" data-link="facebook" target="_blank" aria-label="Facebook"><i class="ph-fill ph-facebook-logo"></i></a></div>
    <div><h4>EMAIL ADDRESS</h4><a href="mailto:boitizonjannamae@gmail.com" target="_blank">boitizonjannamae@gmail.com</a></div>
   </div>
  </div>
 </section>
+<div class="case"></div>
 <div class="modal" role="dialog" aria-modal="true"><div class="sheet"></div></div>
 </div>
 
 <script>
 (function(){
 /* ===== EDIT HERE: your links ===== */
-const LINKS = { linkedin:"https://www.linkedin.com/in/jannaboitizon", cv:"cv.pdf" };
+const LINKS = { linkedin:"https://www.linkedin.com/in/jannaboitizon", facebook:"", cv:"cv.pdf" };  // an icon stays hidden until its link is filled in
 
 /* ===== PHOTO LINKS ===== */
 const MY_PHOTOS = {
   me: "https://raw.githubusercontent.com/maebby/portfolio/main/jgrphc/me.png",
   capstone: "https://raw.githubusercontent.com/maebby/portfolio/main/jgrphc/capslayout.png",
   book: "https://raw.githubusercontent.com/maebby/portfolio/main/jgrphc/mobilelayout.png",
-  rock: "https://raw.githubusercontent.com/maebby/portfolio/main/jgrphc/rposterlayout.png",
+  rock: "https://raw.githubusercontent.com/maebby/portfolio/main/jgrphc/rposter.png",
   magazine: "https://raw.githubusercontent.com/maebby/portfolio/main/jgrphc/grmagcov.jpg",
   event: "https://raw.githubusercontent.com/maebby/portfolio/main/jgrphc/eventposter.png",
   brand: "https://raw.githubusercontent.com/maebby/portfolio/main/jgrphc/fbjlogo.png",
@@ -192,7 +219,27 @@ const IMG = MY_PHOTOS;
    The first project in each tab is the big featured one.
    Fill in "study" to add a case study, e.g. study:{Problem:"...",Role:"...",Process:"...",Result:"..."} ===== */
 const WORKS = [
- {img:"capstone",cat:"Apps & Web",title:"Capstone Project",tags:"Academic · Mobile / Web Development",study:{Problem:"Add the problem LEARNOVA++ solves.",Role:"Add what you did.",Process:"Add your research, wireframes and testing.",Result:"Add the outcome and what you learned."}},
+ {img:"capstone",cat:"Apps & Web",title:"Capstone Project",tags:"Academic · Mobile / Web Development",study:{
+   "Overview":
+   "LEARNOVA++ is our capstone project: a learning platform for Inosloban-Marawoy Integrated National High School in Lipa City. Students, teachers and school admins each get their own web portal, and students also get an Android mobile app. The platform keeps lessons, quizzes and grades in one place, and it uses AI to spot where each student is struggling and help them catch up.",
+   
+   "Key features":
+   "Weakness analysis by subject and topic, based on lower and higher order thinking skills (LOTS and HOTS). Recommended remedial content for each student. An AI learning assistant that helps faculty create reviewers from student weaknesses. Class rankings and leaderboards that stay anonymous. Anonymous teacher evaluation.",
+   
+   "The problem":
+   "The school has nearly 4,000 students and teachers, but no learning management system. Lessons and materials were scattered, and teachers usually found out a student was struggling only after it was too late to help. In our survey of 16 educators, 75% of those who take more than a week to spot a weakness called that detection too late. Teacher evaluations were also done on paper, so students couldn't give honest feedback anonymously.",
+   
+   "My role":
+   "I designed and built the student mobile app on my own, using Flutter for Android. That covers the screens students use every day: dashboard, class schedule, lessons, assignments, quizzes, performance and rankings, notifications and profile. It also includes 'My Weaknesses', which shows which topics need the most attention, and 'LearnFix', which gives personalized review material and practice quizzes. My teammates and I built the web portals and backend together. Because I worked with them, I understand how the whole system fits together, from the AI analysis to the teacher tools.",
+   
+   "Design process":
+   "We started by talking to the school. We interviewed the Assistant Principal and surveyed teachers about their problems. Then I sketched the app screens and built clickable prototypes in Figma. I kept the design simple so students could find their lessons and weak topics in a few taps. During development we held regular check-ins with the principal, assistant principal, a faculty representative and student representatives. We adjusted features based on what they said. Near the end, 106 people tested the system: 70 students, 29 teachers, 2 administrators and 5 IT experts. They rated it on how well it works, how easy it is to use and how secure it is.",
+   
+   "Outcome":
+   "Every group rated LEARNOVA++ 'Strongly Agree' on a 5-point scale: teachers 4.94, students 4.90, administrators 5.00 and IT experts 4.91. All of these were above our 4.0 target. Security scored a perfect 5.00 from teachers, students and administrators. This project taught me how to turn real school problems into screens students actually want to use. It also taught me to build for a user group I could talk to directly, and to work with a team where the mobile and web sides have to match."
+ },
+ gallery:[]   // extra screenshots, e.g. ["jgrphc/screen1.png","jgrphc/screen2.png"]
+},
  {img:"book",cat:"Apps & Web",title:"Book App Prototype",tags:"Academic · Mobile UI design & Interface Organization"},
  {img:"rock",cat:"Posters & Editorial",title:"Rock Poster",tags:"Graphic Design · Composition · Typography"},
  {img:"magazine",cat:"Posters & Editorial",title:"Magazine Cover",tags:"Editorial Design · Typography · Layout Design · Visual Composition"},
@@ -206,7 +253,7 @@ const calm=matchMedia("(prefers-reduced-motion: reduce)").matches, mouse=matchMe
 const go=el=>el.scrollIntoView({behavior:calm?"auto":"smooth"});
 
 $$("[data-img]").forEach(i=>i.src=IMG[i.dataset.img]);
-$$("[data-link]").forEach(a=>{const u=LINKS[a.dataset.link]; if(u) a.href=u; else a.onclick=e=>e.preventDefault();});
+$$("[data-link]").forEach(a=>{const u=LINKS[a.dataset.link]; if(u) a.href=u; else if(a.classList.contains("ico")) a.remove(); else a.onclick=e=>e.preventDefault();});
 
 function split(el,start){
  const t=el.textContent; el.setAttribute("aria-label",t); let n=0;
@@ -226,10 +273,10 @@ const watch=()=>$$(".rv:not(.in),.wipe:not(.in),.late").forEach(el=>io.observe(e
 /* clip-path hides the photo from the observer, so watch its section instead */
 new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){$(".wipe").classList.add("in");o.disconnect();}},{threshold:.15}).observe($(".about"));
 
-const card=(w,i)=>`<div class="rv" style="transition-delay:${i%3*.12}s"><div class="card" tabindex="0" role="button" data-open="${WORKS.indexOf(w)}"><div class="pic"><img src="${IMG[w.img]}" alt="${w.title}"></div><h3>${w.title}</h3><p>${w.tags}</p><span class="go">→</span></div></div>`;
+const card=(w,i)=>`<div class="rv" style="transition-delay:${i%3*.12}s"><div class="card" tabindex="0" role="button" data-open="${WORKS.indexOf(w)}"><div class="pic"><img src="${IMG[w.img]}" alt="${w.title}"></div><div class="meta"><div><h3>${w.title}</h3><p>${w.tags}</p></div><span class="go">→</span></div></div></div>`;
 function show(cat){
  const list=WORKS.filter(w=>cat==="All"||w.cat===cat), [f,...rest]=list;
- $("#mbWork").innerHTML=`<div class="card feat swap" tabindex="0" role="button" data-open="${WORKS.indexOf(f)}"><div class="pic"><img src="${IMG[f.img]}" alt="${f.title}"></div><div><p><b>FEATURED</b></p><h3>${f.title}</h3><p>${f.tags}</p><span class="go">→</span></div></div><div class="grid">${rest.map(card).join("")}</div>`;
+ $("#mbWork").innerHTML=`<div class="card feat swap" tabindex="0" role="button" data-open="${WORKS.indexOf(f)}"><div class="pic"><img src="${IMG[f.img]}" alt="${f.title}"></div><div><p><b>FEATURED</b></p><div class="meta"><div><h3>${f.title}</h3><p>${f.tags}</p></div><span class="go">→</span></div>${f.study?'<p class="cta">View case study</p>':""}</div></div><div class="grid">${rest.map(card).join("")}</div>`;
  $$("#mbTabs button").forEach(b=>b.classList.toggle("on",b.textContent===cat));
  watch(); if(mouse) $$(".card").forEach(tilt);
 }
@@ -241,21 +288,38 @@ function tilt(c){
 ["All",...new Set(WORKS.map(w=>w.cat))].forEach(c=>{const b=document.createElement("button");b.textContent=c;b.onclick=()=>show(c);$("#mbTabs").appendChild(b);});
 show("All");
 
-const modal=$(".modal"), sheet=$(".sheet"); let last;
+const modal=$(".modal"), sheet=$(".sheet"), page=$(".case"); let last;
 function open(el){
- const w=WORKS[el.dataset.open]; last=el;
- sheet.innerHTML=`<button data-close>✕ Close</button><img src="${IMG[w.img]}" alt="${w.title}" style="height:auto;border-radius:16px;margin:16px 0"><h3 style="font-size:30px">${w.title}</h3><p>${w.tags}</p>`+Object.entries(w.study||{}).map(([k,v])=>`<div style="margin-top:20px"><h4 style="margin:0">${k}</h4><p>${v}</p></div>`).join("");
+ const i=el.dataset.open, w=WORKS[i]; last=el;
+ if(w.study){ history.pushState(null,"","#case-"+w.img); route(); return; }
+ sheet.innerHTML=`<button data-close>✕ Close</button><img src="${IMG[w.img]}" alt="${w.title}" style="height:auto;border-radius:16px;margin:16px 0"><h3 style="font-size:30px">${w.title}</h3><p>${w.tags}</p>`;
  modal.classList.add("open"); modal.scrollTop=0; $("[data-close]").focus();
 }
+function route(){
+ const w=WORKS.find(x=>x.study&&location.hash==="#case-"+x.img);
+ page.classList.toggle("open",!!w); document.documentElement.style.overflow=w?"hidden":"";
+ if(!w) return;
+ const parts=Object.entries(w.study).filter(([k,v])=>v);
+ page.innerHTML=`<div class="wrap"><button class="btn" data-back>← Back to works</button>
+  <p class="kicker">Case study</p><h2>${w.title}</h2><p>${w.tags}</p>
+  <img class="shot" src="${IMG[w.img]}" alt="${w.title}">
+  ${parts.map(([k,v],n)=>`<div class="row" style="animation-delay:${.2+n*.15}s"><h3><span>0${n+1}</span> ${k}</h3><p>${v}</p></div>`).join("")}
+  <div class="gal">${(w.gallery||[]).map(g=>`<img src="${g}" alt="${w.title} screen">`).join("")}</div>
+  <button class="btn" data-back>← Back to works</button></div>`;
+ page.scrollTop=0; page.querySelector("[data-back]").focus();
+}
+function back(){ history.replaceState(null,"",location.pathname+location.search); route(); if(last) last.focus(); }
+addEventListener("popstate",route); route();
 const close=()=>{modal.classList.remove("open"); if(last)last.focus();};
 root.addEventListener("click",e=>{
  const g=e.target.closest("[data-go]"), o=e.target.closest("[data-open]");
  if(g) go($("#mb-"+g.dataset.go));
  if(o) open(o);
+ if(e.target.closest("[data-back]")) back();
  if(e.target===modal||e.target.closest("[data-close]")) close();
 });
 root.addEventListener("keydown",e=>{
- if(e.key==="Escape") close();
+ if(e.key==="Escape"){ if(page.classList.contains("open")) back(); else close(); }
  if((e.key==="Enter"||e.key===" ")&&e.target.dataset.open){e.preventDefault();open(e.target);}
 });
 
