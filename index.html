@@ -168,7 +168,7 @@ body{margin:0;background:#fcf8f1}
    <div class="line"></div>
    <h3 class="role in1" style="animation-delay:2.4s">Graphic &amp; UI/UX Designer<br>Branding, Editorial &amp; Digital Design</h3>
    <p class="in1" style="animation-delay:2.6s;max-width:540px;margin:14px 0 22px">I care about how things look and how they feel to use — currently building skills toward crafting digital experiences that are as intentional as they are functional.</p>
-   <div class="in1" style="animation-delay:2.8s;display:flex;gap:18px;align-items:center;flex-wrap:wrap"><button class="btn" data-go="works">See my works</button><a class="ico" href="#" data-link="linkedin" target="_blank" aria-label="LinkedIn"><i class="ph-fill ph-linkedin-logo"></i></a></div>
+   <div class="in1" style="animation-delay:2.8s;display:flex;gap:18px;align-items:center;flex-wrap:wrap"><button class="btn" data-go="works">See My Works</button><a class="ico" href="#" data-link="linkedin" target="_blank" aria-label="LinkedIn"><i class="ph-fill ph-linkedin-logo"></i></a></div>
   </div>
   <div class="stage in1" style="animation-delay:2s" aria-hidden="true">
    <div class="shape" data-depth="25" style="left:4%;top:8%;width:74%;height:52%;rotate:-6deg"><div class="win"><i></i><i></i><i></i><b style="width:60%"></b><b style="width:85%"></b><b style="width:40%;background:#ff914d"></b></div></div>
@@ -350,8 +350,8 @@ function route(){
  page.classList.toggle("open",!!w); document.documentElement.style.overflow=w?"hidden":"";
  if(!w) return;
  const parts=Object.entries(w.study).filter(([k,v])=>v);
- page.innerHTML=`<div class="wrap"><button class="btn" data-back>← Back to works</button>
-  <p class="kicker">Case study</p><h2>${w.title}</h2><p>${w.tags}</p>
+ page.innerHTML=`<div class="wrap"><button class="btn" data-back>← Back to Works</button>
+  <p class="kicker">${w.img==="capstone"?"Case Study":"Project Details"}</p><h2>${w.title}</h2><p>${w.tags}</p>
   <img class="shot" src="${IMG[w.img]}" alt="${w.title}">
   ${parts.map(([k,v],n)=>`<div class="row" style="animation-delay:${.2+n*.15}s"><h3><span>0${n+1}</span> ${k}</h3><p>${v}</p></div>`).join("")}
   <div class="gal">${(w.gallery||[]).map(g=>`<img src="${g}" alt="${w.title} screen">`).join("")}</div>
