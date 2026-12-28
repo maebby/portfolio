@@ -397,7 +397,7 @@ if(!calm){
  (function loop(){
   offset-=.7+speed*.5; speed*=.92; const half=strip.offsetWidth/2; if(half&&-offset>half) offset+=half;
   strip.style.transform=`translateX(${offset}px)`;
-  cx+=(mx-cx)*.18; cy+=(my-cy)*.18; cur.style.transform=`translate(${cx}px,${cy}px)`;
+  cx+=(mx-cx)*.18; cy+=(my-cy)*.18; cur.style.translate=`${cx}px ${cy}px`;
   requestAnimationFrame(loop);
  })();
 }
