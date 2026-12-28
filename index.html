@@ -78,7 +78,10 @@ body{margin:0;background:#fcf8f1}
 #mb .contact h2{color:var(--c);font-size:clamp(42px,8vw,86px)}
 #mb .cols{display:flex;flex-wrap:wrap;gap:70px;margin-top:60px}
 #mb .cols a{display:inline-flex;align-items:center;vertical-align:top;height:44px;line-height:1;margin-top:8px;max-width:100%;transition:translate .3s,color .3s;overflow-wrap:anywhere}
-#mb .cols a:hover{translate:12px 0;color:var(--c)}
+#mb .cols a:hover{translate:12px 0}
+ /* email matches the LinkedIn icon: cream, dark on hover */
+#mb .cols a{color:var(--c)}
+#mb .cols a:hover{color:var(--d)}
 #mb .modal{position:fixed;inset:0;z-index:20;background:#3e3e3ee8;overflow:auto;padding:5vh 16px;display:none}
 #mb .modal.open{display:block;animation:mbFade .3s}
 #mb .sheet{background:var(--c);border-radius:26px;max-width:800px;margin:auto;padding:26px;animation:mbIn .5s}
