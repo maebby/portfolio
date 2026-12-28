@@ -140,6 +140,10 @@ body{margin:0;background:#fcf8f1}
 #mb .go{background:none;border:2px solid var(--o);color:var(--o);font-size:18px}
 #mb .card:hover .go{background:var(--o);color:var(--d)}
 #mb .feat .meta{justify-content:flex-start;gap:28px}
+/* bigger featured title, uncropped previews */
+#mb .card.feat h3{font-size:clamp(26px,3.4vw,40px)}
+#mb .card.feat p{font-size:16px}
+#mb .pic img{object-fit:contain}
 </style>
 <div id="mb">
 <div class="curtain" aria-hidden="true"><div data-hop>maebby</div></div>
@@ -235,52 +239,52 @@ const WORKS = [
    "My role":"I designed and built the student mobile app on my own, using Flutter for Android. That covers the screens students use every day: dashboard, class schedule, lessons, assignments, quizzes, performance and rankings, notifications and profile. It also includes 'My Weaknesses', which shows which topics need the most attention, and 'LearnFix', which gives personalized review material and practice quizzes. My teammates and I built the web portals and backend together. Because I worked with them, I understand how the whole system fits together, from the AI analysis to the teacher tools.",
    "Design process":"We started by talking to the school. We interviewed the Assistant Principal and surveyed teachers about their problems. Then I sketched the app screens and built clickable prototypes in Figma. I kept the design simple so students could find their lessons and weak topics in a few taps. During development we held regular check-ins with the principal, assistant principal, a faculty representative and student representatives. We adjusted features based on what they said. Near the end, 106 people tested the system: 70 students, 29 teachers, 2 administrators and 5 IT experts. They rated it on how well it works, how easy it is to use and how secure it is.",
    "Outcome":"Every group rated LEARNOVA++ 'Strongly Agree' on a 5-point scale: teachers 4.94, students 4.90, administrators 5.00 and IT experts 4.91. All of these were above our 4.0 target. Security scored a perfect 5.00 from teachers, students and administrators. This project taught me how to turn real school problems into screens students actually want to use. It also taught me to build for a user group I could talk to directly, and to work with a team where the mobile and web sides have to match."
- },
- gallery:[]   // extra screenshots, e.g. ["jgrphc/screen1.png","jgrphc/screen2.png"]
- },
+ }},
 
  {img:"book",cat:"Apps & Web",title:"Book App Prototype",tags:"Academic · Mobile UI design & Interface Organization",study:{
-   "Overview":"An academic prototype of a mobile book shopping app, where readers can discover books and manage their account.",
+   "Overview":"An academic prototype of a mobile book shopping app that covers two needs: discovering books and managing your account.",
    "Key features":"Featured books, categories and best sellers on the home screen. A profile with wishlist, orders and reading history. Settings for account details, notifications, dark mode and language.",
-   "The goal":"To help readers browse many books without feeling overwhelmed, and find account options quickly.",
+   "The goal":"A bookstore offers a lot at once, so my goal was to make browsing feel relaxed while keeping account options easy to find.",
    "My role":"I designed the mobile screens and organized the layout and navigation.",
-   "Design process":"I grouped related options into clear sections, used book covers as the main visuals, and kept the bottom navigation the same on every screen. Soft greens, yellows and peach keep it warm and friendly."
+   "Design process":"I grouped related options so readers know where to look, and let the book covers do most of the visual work. The bottom navigation stays put on every screen, while soft greens, yellows and peach make the app feel warm and unhurried."
  }},
 
  {img:"rock",cat:"Posters & Editorial",title:"Rock Poster",tags:"Graphic Design · Composition · Typography",study:{
-   "Overview":"A poster design featuring the Japanese rock band ONE OK ROCK.",
-   "Concept":"I wanted it to feel raw and energetic, like a vintage gig poster.",
+   "Overview":"A poster featuring the Japanese rock band ONE OK ROCK.",
+   "Concept":"I wanted the energy of a live show with the rough character of a vintage gig poster.",
    "My role":"Layout, photo treatment and typography.",
-   "Design choices":"A two-color palette of deep red and cream ties the different photos together. The group shot sits in the center, with smaller live performance shots framing it. The band name is stacked in large rounded letters to anchor the bottom."
+   "Design choices":"Limiting the palette to deep red and cream lets very different photos read as one piece. The group shot anchors the center, the smaller performance shots add movement around it, and the large rounded band name grounds the bottom."
  }},
 
  {img:"magazine",cat:"Posters & Editorial",title:"Magazine Cover",tags:"Editorial Design · Typography · Layout Design · Visual Composition",study:{
-   "Overview":"An editorial cover design about Gracie Abrams' debut album, Good Riddance.",
-   "Concept":"A quiet, intimate mood to match an emotional album.",
+   "Overview":"An editorial cover about Gracie Abrams' debut album, Good Riddance.",
+   "Concept":"The album feels personal, so I aimed for a cover that feels quiet and close rather than loud.",
    "My role":"Cover layout, typography and color treatment.",
-   "Design choices":"The album title runs up the side and across the top, framing the portrait like a masthead. Warm amber on black keeps the focus on the face. Small details such as the issue number and release date make it read like a real magazine."
+   "Design choices":"Warm amber light against black draws the eye straight to the face. The oversized title frames the portrait, while the small details stay understated so they add realism without competing with it."
  }},
 
  {img:"event",cat:"Posters & Editorial",title:"Event Poster",tags:"Event Poster Design · Editorial Layout · Typography",study:{
-   "Overview":"A poster for a health seminar called How to Live a Healthier Life.",
-   "The goal":"To make the topic feel approachable and the event details easy to find.",
+   "Overview":"A poster for a health seminar, The Advantages of a Healthy Lifestyle.",
+   "The goal":"To make a health topic feel inviting instead of clinical, with details people can find at a glance.",
    "My role":"Poster layout and typography.",
-   "Design choices":"Vegetable and leaf illustrations frame the content and hint at healthy living. A large title leads the eye first, followed by a clear date block, the venue and a register button."
+   "Design choices":"Vegetables and leaves signal the theme before anyone reads a word. The information then flows from the title to the date, venue and contact details."
  }},
 
  {img:"brand",cat:"Branding & Marketing",title:"Branding Design",tags:"Logo Design · Promotional Design · E-commerce",study:{
    "Overview":"A logo for Fits by J, a clothing brand.",
    "The goal":"An elegant, feminine identity that stays readable on tags, packaging and online shops.",
    "My role":"Logo design and color selection.",
-   "Design choices":"A classic serif paired with a flowing script J gives the name a personal signature. Widely spaced lettering for CLOTHING balances it, and warm brown on blush keeps it soft."
+   "Design choices":"The flowing J gives the brand a personal signature, and the classic serif keeps it polished. Wide spacing in CLOTHING gives the mark room to breathe, with warm brown on blush for softness."
  }},
 
  {img:"food",cat:"Branding & Marketing",title:"Food & Beverage Advertising",tags:"Marketing Graphics · Promotional Design · Typography",study:{
-   "Overview":"A grand opening promo for Seoul Foodie, an eatery offering Filipino-Korean fusion silog.",
-   "The goal":"To announce the opening and make the price and opening hours easy to spot.",
+   "Overview":"A grand opening promo for Seoul Foodie, an eatery serving Filipino-Korean fusion silog.",
+   "The goal":"To build interest in the opening while making the price and hours impossible to miss.",
    "My role":"Promotional layout and typography.",
-   "Design choices":"A bold gradient headline grabs attention first. Warm orange and brown suit the food, the price sits in its own speech bubble, and the dishes take up the center."
- }}
+   "Design choices":"The gradient headline catches the eye first, and the dishes in the center do the persuading. The price gets its own speech bubble, with warm orange and brown to suit the food."
+ },
+ gallery:["jgrphc/sfoodiep2.png"]   // extra screenshots, e.g. ["jgrphc/screen1.png","jgrphc/screen2.png"]
+ }
 ];
 
 const root=document.getElementById("mb"), $=s=>root.querySelector(s), $$=s=>[...root.querySelectorAll(s)];
