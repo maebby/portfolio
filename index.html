@@ -142,7 +142,13 @@ body{margin:0;background:#fcf8f1}
 @keyframes mbPulse{0%{box-shadow:0 0 0 0 #ff914daa}70%,100%{box-shadow:0 0 0 16px #ff914d00}}
 @media(max-width:760px){#mb .hero .wrap,#mb .about .wrap,#mb .feat{grid-template-columns:1fr}#mb .stage{height:340px}#mb nav>b:last-child{display:none}}
 @media(prefers-reduced-motion:reduce){#mb *{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}#mb .curtain{display:none}}
-/* icons only, no circle */
+/* tighter contact section on phones */
+@media(max-width:760px){
+ #mb .contact{padding:70px 0;min-height:0}
+ #mb .cols{gap:24px;margin-top:32px}
+ #mb .cols h4{margin:0 0 6px}
+}
+ /* icons only, no circle */
 #mb .ico,#mb .hero .ico,#mb .cols .ico{background:none;width:auto;height:auto;font-size:44px;color:var(--d);margin-right:18px}
 #mb .cols .ico{color:var(--c)}
 #mb .ico:hover,#mb .hero .ico:hover{background:none;color:var(--o)}
