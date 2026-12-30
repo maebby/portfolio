@@ -191,10 +191,10 @@ body{margin:0;background:#fcf8f1}
   <div>
    <h2 class="rv">About Me</h2>
    <p class="words rv" style="font-weight:500;margin-top:16px">I’m Janna Boitizon (maebby), a BSIT student majoring in Mobile and Web Applications with a focus on UI/UX and visual design. Inspired by story-driven games, manga, and editorial layouts, I’m drawn to how pacing, clarity, and detail shape the way people experience a story—and I bring that same mindset to crafting intentional digital and visual products.</p>
-   <h4 class="rv">SOFTWARE SKILLS</h4>
-   <div class="skills rv"><i tabindex="0">Figma</i><i tabindex="0">Photoshop</i><i tabindex="0">Canva</i><i tabindex="0">CapCut</i><i tabindex="0">Visual Studio Code</i><i tabindex="0">Android Studio</i></div>
-   <h4 class="rv">DESIGN & DEVELOPMENT</h4>
-   <div class="skills rv"><i tabindex="0">UI Design</i><i tabindex="0">Prototyping</i><i tabindex="0">Layout</i><i tabindex="0">Typography</i><i tabindex="0">Branding</i><i tabindex="0">Flutter</i></div>
+   <h4 class="rv">SOFTWARE & TOOLS</h4>
+   <div class="skills rv"><i tabindex="0">Figma</i><i tabindex="0">Photoshop</i><i tabindex="0">Canva</i><i tabindex="0">CapCut</i><i tabindex="0">GitHub</i></div>
+   <h4 class="rv">CORE DESIGN SKILLS</h4>
+   <div class="skills rv"><i tabindex="0">UI Design</i><i tabindex="0">Wireframing</i><i tabindex="0">Prototyping</i><i tabindex="0">Layout</i><i tabindex="0">Typography</i><i tabindex="0">Branding</i><i tabindex="0">Layout & Composition</i></div>
   </div>
  </div>
 </section>
@@ -244,60 +244,60 @@ const IMG = MY_PHOTOS;
 
 /* ===== EDIT HERE: your projects. cat = which tab it belongs to ===== */
 const WORKS = [
- {img:"capstone",cat:"Apps & Web",title:"Capstone Project",tags:"Academic · Mobile / Web Development",study:{
-   "Overview":"LEARNOVA++ is our capstone project: a learning platform for Inosloban-Marawoy Integrated National High School in Lipa City. Students, teachers and school admins each get their own web portal, and students also get an Android mobile app. The platform keeps lessons, quizzes and grades in one place, and it uses AI to spot where each student is struggling and help them catch up.",
-   "Key features":"Weakness analysis by subject and topic, based on lower and higher order thinking skills (LOTS and HOTS). Recommended remedial content for each student. An AI learning assistant that helps faculty create reviewers from student weaknesses. Class rankings and leaderboards that stay anonymous. Anonymous teacher evaluation.",
-   "The problem":"The school has nearly 4,000 students and teachers, but no learning management system. Lessons and materials were scattered, and teachers usually found out a student was struggling only after it was too late to help. In our survey of 16 educators, 75% of those who take more than a week to spot a weakness called that detection too late. Teacher evaluations were also done on paper, so students couldn't give honest feedback anonymously.",
-   "My role":"I designed and built the student mobile app on my own, using Flutter for Android. That covers the screens students use every day: dashboard, class schedule, lessons, assignments, quizzes, performance and rankings, notifications and profile. It also includes 'My Weaknesses', which shows which topics need the most attention, and 'LearnFix', which gives personalized review material and practice quizzes. My teammates and I built the web portals and backend together. Because I worked with them, I understand how the whole system fits together, from the AI analysis to the teacher tools.",
-   "Design process":"We started by talking to the school. We interviewed the Assistant Principal and surveyed teachers about their problems. Then I sketched the app screens and built clickable prototypes in Figma. I kept the design simple so students could find their lessons and weak topics in a few taps. During development we held regular check-ins with the principal, assistant principal, a faculty representative and student representatives. We adjusted features based on what they said. Near the end, 106 people tested the system: 70 students, 29 teachers, 2 administrators and 5 IT experts. They rated it on how well it works, how easy it is to use and how secure it is.",
-   "Outcome":"Every group rated LEARNOVA++ 'Strongly Agree' on a 5-point scale: teachers 4.94, students 4.90, administrators 5.00 and IT experts 4.91. All of these were above our 4.0 target. Security scored a perfect 5.00 from teachers, students and administrators. This project taught me how to turn real school problems into screens students actually want to use. It also taught me to build for a user group I could talk to directly, and to work with a team where the mobile and web sides have to match."
+ {img:"capstone",cat:"Apps & Web",title:"Capstone Project",tags:"Academic · Web & Mobile UI/UX Design",study:{
+   "Overview":"LEARNOVA++ is a web and mobile learning platform designed for Inosloban-Marawoy Integrated National High School in Lipa City. Serving students, teachers, and school admins, it centralizes lessons, quizzes, and grades while using AI to pinpoint where students are struggling and recommend targeted review material.",
+   "The problem":"With nearly 4,000 students and teachers, the school had no central learning management system. Materials were scattered, and 75% of surveyed educators who took over a week to spot a student's weak topic said that delay was too late to intervene. Teacher evaluations were also paper-based, preventing honest, anonymous student feedback.",
+   "My role":"Lead UI/UX Designer for the student mobile app (with full Flutter frontend implementation). I designed the complete student experience—covering the dashboard, schedule, lessons, quizzes, performance rankings, 'My Weaknesses' topic tracker, and 'LearnFix' personalized study tool—and collaborated closely with my team on the web portals so the entire system felt cohesive.",
+   "Design process":"We began with user discovery, interviewing the Assistant Principal and surveying 16 educators to map their daily pain points. I translated those findings into wireframes and clickable Figma prototypes, prioritizing clear visual hierarchy, high-contrast readability, and simple navigation so high school students could reach lessons or weak topics in just a few taps. Regular feedback sessions with school administrators, faculty, and student reps guided our layout refinements before launching usability testing with 106 participants.",
+   "Key features":"Topic-level weakness tracking based on LOTS and HOTS, 'LearnFix' personalized remedial content and practice quizzes, an AI reviewer generator for teachers, anonymized class leaderboards, and confidential digital faculty evaluations.",
+   "Outcome":"Across 106 evaluators (70 students, 29 teachers, 2 admins, and 5 IT experts), LEARNOVA++ earned 'Strongly Agree' usability and functionality ratings across every group—scoring 4.90 from students, 4.94 from teachers, 5.00 from admins, and 4.91 from IT experts (exceeding our 4.0 benchmark). Designing for a live school community taught me how to turn complex data into calm, intuitive interfaces."
  }},
 
- {img:"book",cat:"Apps & Web",title:"Book App Prototype",tags:"Academic · Mobile UI design & Interface Organization",study:{
-   "Overview":"An academic prototype of a mobile book shopping app that covers two needs: discovering books and managing your account.",
-   "Key features":"Featured books, categories and best sellers on the home screen. A profile with wishlist, orders and reading history. Settings for account details, notifications, dark mode and language.",
-   "The goal":"A bookstore offers a lot at once, so my goal was to make browsing feel relaxed while keeping account options easy to find.",
-   "My role":"I designed the mobile screens and organized the layout and navigation.",
-   "Design process":"I grouped related options so readers know where to look, and let the book covers do most of the visual work. The bottom navigation stays put on every screen, while soft greens, yellows and peach make the app feel warm and unhurried."
+ {img:"book",cat:"Apps & Web",title:"Book App Prototype",tags:"Academic · Mobile UI Design & Information Architecture",study:{
+   "Overview":"An academic mobile app prototype for a digital bookstore, designed around two core flows: effortless book discovery and clean account management.",
+   "The goal":"Online bookstores pack a lot of content onto small screens, so my goal was to make browsing feel relaxed and inviting while keeping account tools easy to find.",
+   "My role":"Mobile UI Design, Layout & Navigation Architecture.",
+   "Key features":"Curated featured books, genre categories, and bestsellers on the home feed; a personal profile with wishlists, order tracking, and reading history; and settings for dark mode, language, and notifications.",
+   "Design process":"I grouped related actions into clear visual sections so readers always know where to look, letting the book covers carry the color and energy. A persistent bottom navigation bar keeps core screens one tap away, while soft greens, yellows, and peach give the interface a warm, unhurried feel."
  }},
 
  {img:"rock",cat:"Posters & Editorial",title:"Rock Poster",tags:"Graphic Design · Composition · Typography",study:{
-   "Overview":"A poster featuring the Japanese rock band ONE OK ROCK.",
-   "Concept":"I wanted the energy of a live show with the rough character of a vintage gig poster. In a way, I tried to incorporate the band's aesthetic, feel, and how they express their music.",
-   "My role":"Layout, photo treatment and typography.",
-   "Design choices":"Limiting the palette to deep red and cream lets very different photos read as one piece. The group shot anchors the center, the smaller performance shots add movement around it, and the large rounded band name grounds the bottom."
+   "Overview":"A commemorative gig poster designed for the Japanese rock band ONE OK ROCK.",
+   "Concept":"Designed to capture the raw energy of a live show paired with the gritty, tactile feel of a vintage gig poster, reflecting the band's sound and visual identity.",
+   "My role":"Layout, Photo Treatment & Typography.",
+   "Design choices":"Limiting the palette to deep red and cream unifies different live photos into a single cohesive piece. The central group shot anchors the composition, smaller performance frames add movement around the edges, and the heavy rounded band name grounds the bottom."
  }},
 
  {img:"magazine",cat:"Posters & Editorial",title:"Magazine Cover",tags:"Editorial Design · Typography · Layout Design · Visual Composition",study:{
-   "Overview":"An editorial cover about Gracie Abrams' debut album, Good Riddance.",
-   "Concept":"The album pops up as the first inspiration in making the project, especially when I saw her headshot for the first time, taking advantage of the way the photo was originally edited, I aimed for a cover that feels quiet and close rather than loud.",
-   "My role":"Cover layout, typography and color treatment.",
-   "Design choices":"Warm amber light against black draws the eye straight to the face. The oversized title frames the portrait, while the small details stay understated so they add realism without competing with it."
+   "Overview":"A conceptual editorial cover inspired by Gracie Abrams' debut album, Good Riddance.",
+   "Concept":"Inspired by the intimate mood of the album and the dramatic lighting of the original portrait, I aimed for a cover that feels quiet, cinematic, and close rather than loud.",
+   "My role":"Cover Layout, Typography & Color Treatment.",
+   "Design choices":"Warm amber light set against deep black draws the eye straight to the portrait. Oversized display typography frames the composition, while minimal cover lines add editorial realism without competing with the subject."
  }},
 
  {img:"event",cat:"Posters & Editorial",title:"Event Poster",tags:"Event Poster Design · Editorial Layout · Typography",study:{
-   "Overview":"A poster for a health seminar, The Advantages of a Healthy Lifestyle.",
-   "The goal":"To make a health topic feel inviting instead of clinical, with details people can find at a glance.",
-   "My role":"Poster layout and typography.",
-   "Design choices":"Vegetables and leaves signal the theme before anyone reads a word. The information then flows from the title to the date, venue and contact details."
+   "Overview":"A promotional event poster for a community health seminar, The Advantages of a Healthy Lifestyle.",
+   "The goal":"To make a health seminar feel approachable and inviting rather than overly clinical, while keeping key event details readable at a glance.",
+   "My role":"Poster Layout & Typography.",
+   "Design choices":"Fresh produce illustrations establish the theme before a single word is read, while clear typographic hierarchy guides the viewer cleanly from the headline to the date, venue, and contact info."
  }},
 
- {img:"brand",cat:"Branding & Marketing",title:"Branding Design",tags:"Logo Design · Promotional Design · E-commerce",study:{
-   "Overview":"A logo I made for Fits by J, my mother's online clothing shop, which we ran on Facebook during the pandemic.",
-   "The goal":"An elegant, feminine identity that stays readable on tags, packaging and online shops.",
-   "My role":"Logo design and color selection.",
-   "Design choices":"The flowing J gives the brand a personal signature, and the classic serif keeps it polished. Wide spacing in CLOTHING gives the mark room to breathe, with warm brown on blush for softness."
+ {img:"brand",cat:"Branding & Marketing",title:"Branding Design",tags:"Logo Design · Visual Identity · E-commerce",study:{
+   "Overview":"A brand identity and logo designed for Fits by J, an online clothing boutique we launched on Facebook.",
+   "The goal":"To create an elegant, feminine visual identity that stays crisp and readable across clothing tags, packaging, and social media storefronts.",
+   "My role":"Logo Design, Typography & Color Palette.",
+   "Design choices":"The sweeping custom 'J' gives the mark a personal signature, balanced by a classic serif for a timeless feel. Wide letter-spacing in 'CLOTHING' lets the lockup breathe, while warm brown on soft blush adds warmth and polish."
  },
- gallery:["jgrphc/fbjbanner.png"]   // extra screenshots
+ gallery:["jgrphc/fbjbanner.png"]
  },
 
  {img:"food",cat:"Branding & Marketing",title:"Food & Beverage Advertising",tags:"Marketing Graphics · Promotional Design · Typography",study:{
-   "Overview":"A grand opening promo for Seoul Foodie, an eatery serving Filipino-Korean fusion silog I did for a school entrepreneurship project.",
-   "The goal":"To build interest in the opening while making the price and hours impossible to miss.",
-   "My role":"Promotional layout and typography.",
-   "Design choices":"The gradient headline catches the eye first, and the dishes in the center do the persuading. The price gets its own speech bubble, with warm orange and brown to suit the food."
+   "Overview":"A grand opening promotional graphic for Seoul Foodie, a Filipino-Korean fusion silog concept created for an entrepreneurship project.",
+   "The goal":"To drive opening-day excitement while making the promo price and operating hours impossible to miss in a fast-scrolling social feed.",
+   "My role":"Promotional Layout, Visual Hierarchy & Typography.",
+   "Design choices":"A bold gradient headline hooks attention at the top, letting the food photography sell the offer in the center. Placing the price inside its own callout badge ensures instant readability, backed by warm orange and brown tones that complement the dishes."
  },
- gallery:["jgrphc/sfoodiep2.png"]   // extra screenshots
+ gallery:["jgrphc/sfoodiep2.png"]
  }
 ];
 
