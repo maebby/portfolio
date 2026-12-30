@@ -314,7 +314,7 @@ function split(el,start){
 }
 $$("[data-split]:not(.late)").forEach(el=>split(el,el.dataset.split));
 const hop=$("[data-hop]"); hop.innerHTML=[...hop.textContent].map((c,i)=>`<span style="animation-delay:${i*.07}s">${c}</span>`).join("");
-$("#mbStrip").textContent="UI/UX Design ✦ Visual Design ✦ Mobile & Web Apps ✦ Typography ✦ Branding ✦ ".repeat(10);
+$("#mbStrip").textContent=["UI/UX Design","Visual Design","Mobile & Web Apps","Typography","Branding",""].join("\u00a0\u00a0\u00a0✦\u00a0\u00a0\u00a0").repeat(10);
 
 const words=$(".words"); words.innerHTML=words.textContent.split(" ").map(w=>`<span>${w}</span>`).join(" ");
 const spans=[...words.children];
